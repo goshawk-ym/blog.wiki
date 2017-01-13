@@ -14,3 +14,7 @@
 1. 不同的组件之间如何通信，例如发布订阅的观察者模式怎么实现  http://www.tuicool.com/articles/AzQzEbq
 
 2. 自定义事件如何使用 例如拖动事件onDrag  onDrop
+
+
+### 才坑:
+1. 在解决react组件之间通信时使用了 原生js的dispatchevent方式，测试时发现在IE中，这种触发事件的方式不能重复触发，最后放弃了，使用富组件给子组件传属性或callback函数的方式来代替
